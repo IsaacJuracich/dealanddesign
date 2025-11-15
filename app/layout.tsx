@@ -1,51 +1,44 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Inter_Tight } from "next/font/google";
 import "./globals.css";
 import AOSProvider from "./components/providers/AOSProvider";
 import FramerProvider from "./components/providers/FramerProvider";
 import MetaPixelProvider from "./components/providers/MetaPixelProvider";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
+const interTight = Inter_Tight({
+  variable: "--font-inter-tight",
   subsets: ["latin"],
 });
 
 export const metadata: Metadata = {
-  title: "Animation Template | Next.js with AOS, Framer Motion & Meta Pixel",
+  title: "Deal&Design | Real Estate Marketing Materials",
   description:
-    "A comprehensive Next.js template featuring AOS (Animate On Scroll), Framer Motion animations, and Meta Pixel tracking with TypeScript and Tailwind CSS",
+    "Professional real estate marketing materials including OMs, brochures, social media content, and email marketing templates for commercial real estate teams.",
   keywords: [
-    "Next.js",
-    "React",
-    "TypeScript",
-    "Tailwind CSS",
-    "AOS",
-    "Framer Motion",
-    "Meta Pixel",
-    "Facebook Pixel",
-    "Analytics",
-    "Animations",
-    "Template",
+    "real estate marketing",
+    "offering memorandums",
+    "leasing brochures",
+    "commercial real estate",
+    "property marketing",
+    "real estate design",
+    "investment sales",
+    "capital markets",
   ],
-  authors: [{ name: "Your Name" }],
-  creator: "Your Name",
+  authors: [{ name: "Deal&Design" }],
+  creator: "Deal&Design",
   openGraph: {
-    title: "Animation Template | Next.js with AOS, Framer Motion & Meta Pixel",
+    title: "Deal&Design | Real Estate Marketing Materials",
     description:
-      "A comprehensive Next.js template featuring AOS (Animate On Scroll), Framer Motion animations, and Meta Pixel tracking",
+      "OMs, brochures, social media, and email marketing–done for you",
     type: "website",
     locale: "en_US",
+    url: "https://dealanddesign.com",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Animation Template | Next.js with AOS, Framer Motion & Meta Pixel",
+    title: "Deal&Design | Real Estate Marketing Materials",
     description:
-      "A comprehensive Next.js template featuring AOS (Animate On Scroll), Framer Motion animations, and Meta Pixel tracking",
+      "OMs, brochures, social media, and email marketing–done for you",
   },
   robots: {
     index: true,
@@ -64,9 +57,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
+      <body className={`${interTight.className} antialiased`}>
         <MetaPixelProvider
           config={{
             pixelId: process.env.NEXT_PUBLIC_META_PIXEL_ID || "YOUR_PIXEL_ID",
